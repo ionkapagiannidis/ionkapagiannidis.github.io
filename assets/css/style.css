@@ -157,6 +157,18 @@ h2.label small { display: block; margin-top: 4px; font-weight: 400; letter-spaci
 .item p { color: var(--ink); font-size: 15.5px; }
 .item .fig { font: 300 34px/1 var(--display); letter-spacing: -.02em; color: var(--accent); display: block; margin-bottom: 10px; }
 
+/* Projects */
+.project-links { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin-top: 32px; font-size: 15px; font-weight: 500; }
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 14px 24px; transition: background .15s; }
+.btn:hover { background: var(--ink); }
+.project figure { margin: 48px 0; }
+.project figure:last-child { margin-bottom: 0; }
+.project figure img { width: 100%; height: auto; border: 1px solid var(--rule); }
+.project figcaption { font-size: 13px; color: var(--muted); margin-top: 12px; }
+.steps { padding-left: 22px; max-width: 720px; }
+.steps li { padding-left: 8px; margin-bottom: 14px; }
+.steps li::marker { color: var(--accent); }
+
 /* Education & skills */
 .entries { border-top: 1px solid var(--ink); }
 .entry { display: grid; grid-template-columns: 1fr auto; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
@@ -191,6 +203,7 @@ h2.label small { display: block; margin-top: 4px; font-weight: 400; letter-spaci
 /* Responsive */
 @media (max-width: 1000px) {
   :root { --gap: 48px; --label-col: 180px; }
+  .nav { gap: 18px; font-size: 13.5px; }
   .hero { grid-template-columns: 1fr 240px; }
   .hero h1, .page-head h1 { font-size: 48px; }
 }
