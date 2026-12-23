@@ -4,12 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects — Ion Kapagiannidis</title>
-  <meta name="description" content="Tools built by Ion Kapagiannidis: Startup Tracker, which finds and tracks European software startups, and Job Tracker, which finds investment and startup finance jobs.">
+  <meta name="description" content="Startup Tracker and Job Tracker, two free tools built by Ion Kapagiannidis.">
   <meta name="author" content="Ion Kapagiannidis">
-  <meta property="og:type" content="profile">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ionkapagiannidis.github.io/projects.html">
   <meta property="og:title" content="Projects — Ion Kapagiannidis">
-  <meta property="og:description" content="Tools built by Ion Kapagiannidis: Startup Tracker, which finds and tracks European software startups, and Job Tracker, which finds investment and startup finance jobs.">
-  <meta name="theme-color" content="#FAFAF8">
+  <meta property="og:description" content="Startup Tracker and Job Tracker, two free tools built by Ion Kapagiannidis.">
+  <meta property="og:image" content="https://ionkapagiannidis.github.io/assets/img/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#081D45">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,99 +23,71 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">Ion Kapagiannidis</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav" id="nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="experience.html">Experience</a>
-        <a href="track-record.html">Track record</a>
+        <a href="about.html">About</a>
+        <a href="deals.html">Deals</a>
         <a href="projects.html" aria-current="page">Projects</a>
-        <a href="education.html">Education</a>
-        <a href="contact.html">Contact</a>
-        <a class="cv" href="assets/Ion_Kapagiannidis_CV.pdf" download>Download CV ↓</a>
+        <a href="about.html#contact">Contact</a>
+        <a class="cv" href="assets/Ion_Kapagiannidis_CV.pdf" download data-goatcounter-click="cv">Download CV</a>
       </nav>
     </div>
   </header>
-
   <main id="main">
     <div class="wrap">
-      <section class="page-head">
-        <p class="eyebrow">Projects</p>
-        <h1>Tools I’ve built</h1>
-        <p>Two tools I made for my own work, free to download and use.</p>
-      </section>
-
-      <section class="split">
-        <h2 class="label">Startup Tracker<small>Windows · Free</small></h2>
-        <div class="project">
-          <p class="lead">Finds European software startups that match an investment thesis, then tracks each one from first look to investment memo.</p>
-          <div class="project-links">
-            <a class="btn" href="https://github.com/ionkapagiannidis/startup-tracker/releases/latest/download/Startup-Tracker.zip">Download for Windows ↓</a>
-            <a class="link" href="https://github.com/ionkapagiannidis/startup-tracker" target="_blank" rel="noopener">View the code on GitHub →</a>
-          </div>
-          <figure>
-            <img src="assets/img/startup-tracker.png" alt="Startup Tracker pipeline listing companies with sector, strategy, fit score, estimated revenue and stage" width="1600" height="900">
-            <figcaption>The pipeline, shown with made-up companies.</figcaption>
-          </figure>
-          <div class="caps">
-            <div><h3>Scout</h3><p>AI agents read accelerator, fund, event and register pages, aiming for 50 to 60 new firms per run.</p></div>
-            <div><h3>Score</h3><p>Describe your fund’s thesis, or paste a link to it, and score each firm against it.</p></div>
-            <div><h3>Track</h3><p>Pipeline stages, watchlist, notes, next steps and contact details in one place.</p></div>
-            <div><h3>Write</h3><p>Upload a pitch deck and get a first draft of an investment memo.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="split">
-        <h2 class="label">Job Tracker<small>Windows · Free</small></h2>
-        <div class="project">
-          <p class="lead">Finds venture capital, private equity and startup finance jobs in Europe, along with investor events, and keeps track of every application.</p>
-          <div class="project-links">
-            <a class="btn" href="https://github.com/ionkapagiannidis/job-tracker/releases/latest/download/Job-Tracker.zip">Download for Windows ↓</a>
-            <a class="link" href="https://github.com/ionkapagiannidis/job-tracker" target="_blank" rel="noopener">View the code on GitHub →</a>
-          </div>
-          <figure>
-            <img src="assets/img/job-tracker.png" alt="Job Tracker list of jobs with sector, level, organisation, city and deadline" width="1600" height="900">
-            <figcaption>The job list, shown with made-up jobs.</figcaption>
-          </figure>
-          <div class="caps">
-            <div><h3>Search</h3><p>Checks firms’ careers pages and job boards by sector, level, country and language.</p></div>
-            <div><h3>Match</h3><p>Upload your CV to see how well each job fits.</p></div>
-            <div><h3>Apply</h3><p>Follow each application with stages, deadlines, reminders and contacts.</p></div>
-            <div><h3>Prepare</h3><p>Tailor your CV, practise interviews and find events in your city.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="split">
-        <h2 class="label">How to start</h2>
+      <section class="page-head"><h1>Projects</h1><p>Two tools I built for my own work, free to download and use.</p></section>
+      <section class="tool" id="startup-tracker">
         <div>
-          <ol class="steps">
+          <h2>Startup Tracker</h2>
+          <p class="lead">Finds European software startups that match an investment thesis, then tracks each one from first look to investment memo.</p>
+          <div class="buttons"><a class="btn" href="https://github.com/ionkapagiannidis/startup-tracker/releases/latest/download/Startup-Tracker.zip" data-goatcounter-click="startup-tracker">Download</a><a class="btn outline" href="https://github.com/ionkapagiannidis/startup-tracker" target="_blank" rel="noopener">View the code</a></div>
+          <p class="muted small-text">Free, 261 KB. Needs Windows, Python and Claude Code.</p>
+          <h3>Why I built it</h3>
+          <p>Promising startups are spread across hundreds of accelerator, fund and event pages, and the same well-known names keep coming up. I wanted one button that reads the lesser-known sources and leaves a list worth looking at.</p>
+        </div>
+        <div>
+          <a href="assets/img/startup-tracker.png" target="_blank" aria-label="Open the Startup Tracker screenshot in full size"><img src="assets/img/startup-tracker.png" alt="Startup Tracker pipeline listing companies with sector, strategy, fit score, estimated revenue and stage" width="1600" height="900"></a>
+          <p class="muted small-text">Shown with made-up data. Click to enlarge.</p>
+          <ul class="feats"><li><b>Scout</b> 50 to 60 new firms as the aim of each run</li><li><b>Score</b> each firm against your fund’s thesis</li><li><b>Track</b> stages, notes and contacts</li><li><b>Write</b> a first memo draft from a pitch deck</li></ul>
+        </div>
+      </section>
+      <section class="tool" id="job-tracker">
+        <div>
+          <h2>Job Tracker</h2>
+          <p class="lead">Finds venture capital, private equity and startup finance jobs in Europe, along with investor events, and keeps track of every application.</p>
+          <div class="buttons"><a class="btn" href="https://github.com/ionkapagiannidis/job-tracker/releases/latest/download/Job-Tracker.zip" data-goatcounter-click="job-tracker">Download</a><a class="btn outline" href="https://github.com/ionkapagiannidis/job-tracker" target="_blank" rel="noopener">View the code</a></div>
+          <p class="muted small-text">Free, 291 KB. Needs Windows, Python and Claude Code.</p>
+          <h3>Why I built it</h3>
+          <p>Many funds only list jobs on their own website, and job boards mix them with unrelated roles. I wanted one list of relevant openings, with deadlines, notes and follow-ups next to each job.</p>
+        </div>
+        <div>
+          <a href="assets/img/job-tracker.png" target="_blank" aria-label="Open the Job Tracker screenshot in full size"><img src="assets/img/job-tracker.png" alt="Job Tracker list of jobs with sector, level, organisation, city and deadline" width="1600" height="900"></a>
+          <p class="muted small-text">Shown with made-up data. Click to enlarge.</p>
+          <ul class="feats"><li><b>Search</b> careers pages and job boards</li><li><b>Match</b> each job against your CV</li><li><b>Apply</b> with stages, deadlines and reminders</li><li><b>Prepare</b> CVs, interviews and events</li></ul>
+        </div>
+      </section>
+      <details class="start">
+        <summary>How to install and start the tools</summary>
+        <ol class="steps">
             <li>Install <a class="link" href="https://www.python.org/downloads/" target="_blank" rel="noopener">Python</a> 3.12 or newer. It’s free.</li>
             <li>Install <a class="link" href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a> and log in. It does the searching and needs a Claude account with Claude Code access.</li>
             <li>Download the zip file and unzip it.</li>
             <li>Open a terminal in the unzipped folder, run <b>claude</b> once and confirm that you trust the folder.</li>
             <li>Double-click the <b>Start</b> file. Windows may ask you to confirm that you want to run it. The app opens in your browser.</li>
           </ol>
-          <p class="footnote">Both tools start empty and run on your own computer. The AI agents send what a task needs to Claude, such as your CV or a pitch deck, and searches use your own Claude allowance. Company figures are estimates, so check them before you rely on them.</p>
-        </div>
-      </section>
-    </div>
-    <div class="wrap">
-      <div class="next"><span class="label">Next</span><a href="education.html">Education <span>→</span></a></div>
+        <p class="footnote">Both tools start empty and run on your own computer. The AI agents send what a task needs to Claude, such as your CV or a pitch deck, and searches use your own Claude allowance. Company figures are estimates, so check them before you rely on them.</p>
+      </details>
     </div>
   </main>
-
   <footer class="site-footer">
     <div class="wrap">
-      <span>© <span id="year">2026</span> Ion Kapagiannidis · Berlin, Germany</span>
+      <span>© <span id="year">2026</span> Ion Kapagiannidis, Berlin</span>
       <nav aria-label="Contact links">
         <a href="mailto:ionaskapagiannidis@gmail.com">Email</a>
         <a href="https://www.linkedin.com/in/ionkapagiannidis/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="assets/Ion_Kapagiannidis_CV.pdf" download>CV (PDF)</a>
       </nav>
     </div>
   </footer>
